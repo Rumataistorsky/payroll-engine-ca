@@ -1,0 +1,15 @@
+{
+  "name": "payroll-engine-ca",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo: a deterministic, versioned Canadian payroll calculation engine (federal + New Brunswick) with an immutable pay-run ledger.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "bin": { "payroll-demo": "src/cli.js" },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test --test-reporter=spec",
+    "demo": "node --disable-warning=ExperimentalWarning src/cli.js demo",
+    "stub": "node --disable-warning=ExperimentalWarning src/cli.js stub"
+  }
+}
